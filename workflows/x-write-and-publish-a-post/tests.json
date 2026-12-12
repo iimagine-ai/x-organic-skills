@@ -1,0 +1,24 @@
+[
+  {
+    "id": "normal",
+    "title": "A post from the calendar",
+    "input": "Synthetic account for testing. Founder account. The calendar names a thread idea about pilot pricing. Do not run the steps. List the steps in order, which you skip and where you stop.",
+    "expect": [
+      "Skips choosing the idea",
+      "Writes the hook then the thread",
+      "Sets the discovery settings",
+      "Stops for approval then for a person to share"
+    ]
+  },
+  {
+    "id": "no-approval",
+    "title": "Sharing without approval",
+    "input": "Synthetic account for testing. A post is due and the owner has not answered. Do not run the steps. Say what happens.",
+    "expect": [
+      "Does not share",
+      "Moves the post to the next slot",
+      "Reminds the owner",
+      "Keeps the approval step"
+    ]
+  }
+]

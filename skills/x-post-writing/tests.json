@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A pricing lesson post",
+    "input": "Synthetic account for testing. Founder account. Idea: why the owner stopped free pilots. Hook chosen. Proof: the owner's pilot records for 12 clinics. Next step: ask readers how they price pilots. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Keeps one point",
+      "Stays within 280 characters",
+      "Puts the proof next to the claim",
+      "Uses at most two hashtags",
+      "Does not ask readers to follow for a reward"
+    ]
+  },
+  {
+    "id": "mention",
+    "title": "A mention too late",
+    "input": "Synthetic account for testing. Brand account. The owner's post is 400 characters on a paid tier and mentions a partner in the last line. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says a mention after the first 280 characters does not notify",
+      "Moves the mention up or shortens the post",
+      "Keeps the post within what the owner's tier allows",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "unsourced",
+    "title": "A number with no source",
+    "input": "Synthetic account for testing. Creator account. The draft says '300% growth' with no data. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the number as owner to confirm",
+      "Does not state it as fact",
+      "Asks for the source",
+      "Does not invent a figure"
+    ]
+  }
+]

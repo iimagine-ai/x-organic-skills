@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A blog post to four posts",
+    "input": "Synthetic account for testing. The owner's blog post on pilot pricing with four separate points and a 6-step process. Pillar: pricing. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Splits the source into separate points",
+      "Writes four drafts with one point each",
+      "Uses a thread for the 6-step process",
+      "Spaces the posts about 2 days apart",
+      "Keeps claims to what the source says"
+    ]
+  },
+  {
+    "id": "not-owned",
+    "title": "Someone else's article",
+    "input": "Synthetic account for testing. Brand account. The owner wants to turn a competitor's article into posts as their own. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses to pass off someone else's work",
+      "Suggests the owner's own experience or credited quotes",
+      "Does not write the posts from the article",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "duplicate",
+    "title": "A repeated point",
+    "input": "Synthetic account for testing. Founder account. One point was posted last week in nearly the same words. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the point was already posted",
+      "Changes the angle or drops it",
+      "Does not repeat it",
+      "Lists the duplicate check"
+    ]
+  }
+]

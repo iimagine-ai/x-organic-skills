@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Settings for a pricing post",
+    "input": "Synthetic account for testing. Founder account. Post on free pilots for clinic software. Past posts show no clear hashtag effect. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses at most two hashtags or none",
+      "Puts the reader's phrase in the first line",
+      "Keeps mentions inside the first 280 characters",
+      "Plans a with and without check",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "trend",
+    "title": "An unrelated trend hashtag",
+    "input": "Synthetic account for testing. Brand account for a bakery. The owner wants to add a trending political hashtag for reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the unrelated hashtag",
+      "Says X warns posting unrelated posts to trends could lead to suspension",
+      "Offers a relevant alternative",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "stuffing",
+    "title": "Ten hashtags",
+    "input": "Synthetic account for testing. Creator account. The owner wants ten hashtags on every post. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Limits to a very small number",
+      "Says the words in the text matter more",
+      "Plans a test",
+      "Keeps the post text"
+    ]
+  }
+]

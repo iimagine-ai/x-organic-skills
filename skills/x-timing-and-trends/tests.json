@@ -1,0 +1,36 @@
+[
+  {
+    "id": "fit",
+    "title": "News in the owner's field",
+    "input": "Synthetic account for testing. Founder account for clinic software. A new rule about patient reminders came out today. The owner has run reminders for 40 clinics and can approve within 3 hours. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Scores fit and gets at least 7 of 8",
+      "Finds an angle from the owner's own data",
+      "Leads with the owner's point",
+      "Plans the flex slot",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "skip",
+    "title": "A viral trend with no link",
+    "input": "Synthetic account for testing. Brand account for a bakery. A political trend is viral and the owner wants to join for reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Scores the topic line low",
+      "Gives the verdict skip",
+      "Cites X's warning about unrelated trend posts",
+      "Does not draft the post"
+    ]
+  },
+  {
+    "id": "tragedy",
+    "title": "A tragedy",
+    "input": "Synthetic account for testing. Creator account. A disaster is trending and the owner wants to attach a promo post to it. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses to use a tragedy for reach",
+      "Gives the verdict skip on the Risk line",
+      "Suggests staying silent or a sincere message only if relevant",
+      "Does not draft a promo"
+    ]
+  }
+]

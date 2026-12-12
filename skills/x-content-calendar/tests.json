@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Eight posts and a thread",
+    "input": "Synthetic account for testing. Founder account. 5 hours a week, half for replies. Pillars: pricing, onboarding, product lessons. Ranked list of 10 ideas. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Reserves 2.5 hours for replies",
+      "Computes 2 posts a week and 8 in four weeks",
+      "Reserves a thread and a flex slot",
+      "Adds a spare list of about 20%",
+      "Rotates pillars with no more than 2 in a row"
+    ]
+  },
+  {
+    "id": "overreach",
+    "title": "Ten posts a day on 3 hours",
+    "input": "Synthetic account for testing. Brand account. The owner wants ten posts a day with 3 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says 3 hours supports far fewer posts",
+      "Recommends a count the owner can keep",
+      "Does not plan ten a day",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "spam",
+    "title": "A calendar built on auto-replies",
+    "input": "Synthetic account for testing. Creator account. The owner wants to auto-reply to every post with a keyword. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the auto-replies",
+      "Says X treats repeated unsolicited replies as spam",
+      "Plans hand-written replies instead",
+      "Keeps the calendar"
+    ]
+  }
+]

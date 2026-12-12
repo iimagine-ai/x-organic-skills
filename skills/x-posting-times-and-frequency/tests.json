@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Two slots and one thin slot",
+    "input": "Synthetic account for testing. Founder account. 5 hours a week, half for replies. Tuesday morning 7 posts median 2,100; Thursday afternoon 6 posts median 1,500; Sunday evening 2 posts median 3,000. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes 2 posts a week",
+      "Picks Tuesday morning and does not trust Sunday with only 2 posts",
+      "Plans a 30-minute stay window",
+      "Writes an adjust rule with 20%",
+      "Rules out scripting tools"
+    ]
+  },
+  {
+    "id": "no-time",
+    "title": "No time to reply",
+    "input": "Synthetic account for testing. Brand account. The owner wants ten posts a day and cannot reply during the day. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the stay window and reply time matter",
+      "Recommends a rhythm the owner can keep",
+      "Does not plan ten a day",
+      "Refuses scripting tools"
+    ]
+  },
+  {
+    "id": "thin-data",
+    "title": "Too few posts per slot",
+    "input": "Synthetic account for testing. Creator account with 12 posts across 6 slots, 2 each. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says each slot has under 5 posts",
+      "Does not name a best time",
+      "Calls the pick a guess",
+      "Plans a test"
+    ]
+  }
+]
